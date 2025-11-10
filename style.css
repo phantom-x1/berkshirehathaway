@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  color: #0B1F3A;
+  background-color: #f8f9fb;
+  line-height: 1.8;
+  padding: 0 15px;
+}
+
+.header {
+  text-align: center;
+  padding: 40px 0 20px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.header h1 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  color: #0B1F3A;
+}
+
+.header p {
+  font-size: 14px;
+  color: #555;
+}
+
+.message-container {
+  display: flex;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.message {
+  background: #ffffff;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  padding: 50px 60px;
+  max-width: 850px;
+}
+
+.message h2 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #0B1F3A;
+}
+
+.message p {
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #333;
+}
+
+.message a {
+  color: #0047AB;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.message a:hover {
+  text-decoration: underline;
+}
+
+.signature {
+  font-weight: 700;
+  font-family: "Montserrat", sans-serif;
+  margin-top: -10px;
+}
+
+.footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+  color: #555;
+  border-top: 1px solid #ddd;
+  background-color: #fafafa;
+}
+
+/* REPORT */
+body {
+      font-family: "Montserrat", sans-serif;
+      background-color: white;
+      padding: 20px;
+    }
+
+   p {
+    text-align: center;
+    font-size: 13px;
+   }
+
+    table {
+      width: 70%;
+      border-collapse: collapse;
+      border: 2px solid #000;
+      text-align: center;
+      font-size: 12px;
+      margin: auto;
+      font-family: "Montserrat", sans-serif;
+    }
+
+    th, td {
+      border: 1px solid #000;
+      padding: 4px;
+      font-family: "Montserrat", sans-serif;
+    }
+
+    tbody {
+      font-family: "Montserrat", sans-serif;
+    }
+
+    th {
+      background-color: #fff;
+      font-weight: bold;
+      font-family: "Montserrat", sans-serif;
+    }
+
+    td:nth-child(2) {
+      background-color: #fff8b3; /* light yellow */
+      color: #000;
+      font-weight: bold;
+    }
+
+    td:nth-child(3) {
+      background-color: #b3f0ff; /* light blue */
+      color: #000;
+      font-weight: bold;
+    }
+
+    td:nth-child(4) {
+      background-color: #99ffcc; /* light green */
+      color: #000;
+      font-weight: bold;
+    }
+
+    td:nth-child(5) {
+      background-color: #fff8b3; /* light yellow */
+      color: #000;
+      font-weight: bold;
+    }
+
+    tr:nth-child(odd) td {
+      background-color: #fff;
+    }
+
+    .body-container#link-lan {
+      padding: 30px;
+    }
+
+    .news-section {
+  width: 90%;
+  max-width: 900px;
+  margin: 50px auto;
+  font-family: "Zilla Slab", serif;
+}
+
+.news-header h2 {
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.news-tabs ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  gap: 8px;
+  padding: 0;
+}
+
+.news-tabs a {
+  text-decoration: none;
+  color: #003366;
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: 1px solid #d0d0d0;
+  font-size: 0.9rem;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(5px);
+}
+
+.news-tabs a:hover {
+  background-color: #0047AB;
+  color: white;
+}
+
+.news-list {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.news-item {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+.news-link {
+  font-weight: bold;
+  color: #003366;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.news-item p {
+  margin: 5px 0 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 50px;
+  padding: 20px 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+
+    @media (max-width: 768px) {
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+      th {
+        display: none;
+      }
+      td {
+        border: none;
+        border-bottom: 1px solid #ddd;
+        padding: 10px;
+      }
+    }
